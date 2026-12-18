@@ -1148,23 +1148,6 @@ Total: **<!-- crates-count -->176<!-- /crates-count --> published crates** under
 
 <table>
   <tr>
-    <td colspan="4" align="center"><strong>Production AI / ML Impact</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <sub>COST EFFICIENCY</sub><br/>
-    </td>
-    <td align="center" width="25%">
-      <sub>LATENCY</sub><br/>
-    </td>
-    <td align="center" width="25%">
-      <sub>RAG SCALE</sub><br/>
-    </td>
-    <td align="center" width="25%">
-      <sub>QUALITY</sub><br/>
-    </td>
-  </tr>
-  <tr>
     <td colspan="4" align="center"><strong>Open Source Footprint</strong></td>
   </tr>
   <tr>
@@ -1248,8 +1231,6 @@ Total: **<!-- crates-count -->176<!-- /crates-count --> published crates** under
 <details>
 <summary><strong>Highlights</strong></summary>
 <br/>
-
-**Southwest Airlines** - AI/ML Engineer
 
 **GPS IT Solutions** - AI/ML Engineer
 - Built GPT-4 + RAG content generation platform with compliance validation, reducing production time by 40%
