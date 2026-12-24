@@ -411,7 +411,7 @@ Each ships a CLI, a programmatic API, and (for the linters) a composite GitHub A
 ### What I Build
 
 ```
- ML Systems           Fault prediction, embedding pipelines, model evaluation, cost-optimized inference
+ ML Systems           Embedding pipelines, model evaluation, cost-optimized inference
  Agentic AI           RAG pipelines, LangGraph workflows, query routing, hallucination detection
  Cloud Infrastructure AWS (Bedrock, SageMaker, ECS, OpenSearch), GCP, Azure, Kubernetes, Terraform
  Full-Stack           React/TypeScript + Java/Python backend APIs, CI/CD, zero-downtime deployments
